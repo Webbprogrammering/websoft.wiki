@@ -2,25 +2,31 @@ You need a set of basic development tools. You can use those as proposed below, 
 
 
 
-## Texteditor
+## General setup
+
+These are the tools you will need to enter the course.
+
+
+
+### Texteditor
 
 You need a texteditor or IDE. A plain texteditor will suffice, for example [Atom](https://atom.io/) or [Visual Studio Code](https://code.visualstudio.com/).
 
 
 
-## Git
+### Git
 
 You need the code versioning system [Git](https://git-scm.com/). I propose you work in a terminal, but the Gui should also work.
 
 
 
-## GitHub
+### GitHub
 
 [GitHub](https://github.com/) is a website offering hosting of Git repos and additional services. It is recommended that you create your own personal account on GitHub.
 
 
 
-## Git Course Repo
+### Git Course Repo
 
 Once you have Git installed you can clone the [course repo](https://github.com/Webbprogrammering/websoft) to your local harddrive.
 
@@ -31,4 +37,18 @@ ls
 ```
 
 
+### Get updated course repo
 
+There may be updates to the course repo and you can retrieve those update to your local version of the repo lite this.
+
+```
+# Move to the repo
+git update
+```
+
+
+<!--
+## Section 1: Additional tools
+
+The following tools are needed to carry out the tasks in this section.
+-->
