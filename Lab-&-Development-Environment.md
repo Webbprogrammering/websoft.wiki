@@ -50,6 +50,15 @@ There may be updates to the course repo and you can retrieve those update to you
 git update
 ```
 
+<!--
+### Create your own course repo on GitHub (optional/advanced)
+
+You may create your own course repo to host your own work all throughout the course. The suggestion is to make the repo private to protect you from unwanted copying of your solutions.
+
+__Setup new github repo, change that to its master__
+__Show how one can get updates from the source__
+<!--
+
 
 <!--
 ## Section 1: Additional tools
