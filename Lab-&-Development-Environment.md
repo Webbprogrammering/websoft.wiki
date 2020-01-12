@@ -36,6 +36,9 @@ cd websoft
 ls
 ```
 
+The repo contains a folder named `example/`, check it out to see what it contains.
+
+
 
 ### Get updated course repo
 
