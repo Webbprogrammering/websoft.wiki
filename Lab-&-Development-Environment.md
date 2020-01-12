@@ -10,7 +10,7 @@ These are the tools you will need to enter the course.
 
 ### Texteditor
 
-You need a texteditor or IDE. A plain texteditor will suffice, for example [Atom](https://atom.io/) or [Visual Studio Code](https://code.visualstudio.com/).
+You need a texteditor or a more advanced Integrated Development Environment (IDE). A plain texteditor will suffice, for example [Atom](https://atom.io/) or [Visual Studio Code](https://code.visualstudio.com/).
 
 
 
@@ -33,7 +33,6 @@ Once you have Git installed you can clone the [course repo](https://github.com/W
 ```
 git clone https://github.com/Webbprogrammering/websoft.git
 cd websoft
-ls
 ```
 
 The repo contains a folder named `example/`, check it out to see what it contains.
