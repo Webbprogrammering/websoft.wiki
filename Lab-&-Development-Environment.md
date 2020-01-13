@@ -46,7 +46,7 @@ The repo contains a folder named `example/`, check it out to see what it contain
 There may be updates to the course repo and you can retrieve those update to your local version of the repo lite this.
 
 ```
-# Move to the repo
+# Change directory to the repo
 git update
 ```
 
