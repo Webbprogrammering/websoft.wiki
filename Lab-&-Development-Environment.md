@@ -51,12 +51,14 @@ Once you have Git installed, and you have forked the course repo, then you can c
 
 Go to your repo, find the button labeled "Clone or Download". Open up your terminal and clone the repo. It will initially be easiest to use `https` as the cloning method. Feel free to use `ssh` if you understand what needs to be configured.
 
+Change `YOUR-ACCOUNT` to your own account name.
+
 ```
-git clone https://github.com/your-account/websoft.git
+git clone https://github.com/YOUR-ACCOUNT/websoft.git
 cd websoft
 ```
 
-The repo contains a folder named `example/`, check it out to see what it contains.
+The course repo contains a folder named `example/`, check it out to see what it contains.
 
 
 
