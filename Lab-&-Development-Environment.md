@@ -22,7 +22,7 @@ You need the code versioning system [Git](https://git-scm.com/). I propose you w
 
 ### GitHub
 
-[GitHub](https://github.com/) is a website offering hosting of Git repos and additional services. It is recommended that you create your own personal account on GitHub.
+[GitHub](https://github.com/) is a website offering hosting of Git repos and additional services. You should create your own personal account on GitHub. You will need it when you later on create your own git repo for the course.
 
 
 
