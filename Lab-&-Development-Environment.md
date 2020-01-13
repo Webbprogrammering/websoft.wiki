@@ -37,7 +37,7 @@ cd websoft
 
 The repo contains a folder named `example/`, check it out to see what it contains.
 
-**Note.** Do not change any of the files in the repo, that may make it more difficult to gen an updated version of the course repo. If you want to play and modify an example-program, then take a copy of it and move it below the folder `me/` which should contain all your own work in the course.
+**Note.** Do not change any of the files in the repo, that may make it more difficult to get an updated version of the course repo. If you want to play and modify an example-program, then take a copy of it and move it below the folder `me/` which should contain all your own work in the course.
 
 
 
