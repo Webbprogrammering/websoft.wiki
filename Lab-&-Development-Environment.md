@@ -45,7 +45,7 @@ There are more information about [forking a repo](https://help.github.com/en/git
 
 
 
-### Clone the course repo
+### Clone your version of the course repo
 
 Once you have Git installed, and you have forked the course repo, then you can clone your own version of the to your local harddrive.
 
