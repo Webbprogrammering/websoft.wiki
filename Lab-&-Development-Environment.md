@@ -25,19 +25,34 @@ git config user.email "your@email.somewhere"
 git config user.name "Your Name"
 ```
 
+You can get some help to [set up Git](https://help.github.com/en/github/getting-started-with-github/set-up-git) in the help section.
+
+
 
 ### GitHub
 
-[GitHub](https://github.com/) is a website offering hosting of Git repos and additional services. You should create your own personal account on GitHub. You will need it when you later on create your own git repo for the course.
+[GitHub](https://github.com/) is a website offering hosting of Git repos and additional services. You should create your own personal account on GitHub. You will need it to create your own git repo for the course.
 
 
 
-### Git Course Repo
+### Fork the course repo
 
-Once you have Git installed you can clone the [course repo](https://github.com/Webbprogrammering/websoft) to your local harddrive.
+Lets create your own copy of the course repo. Start by login to GitHub with your new user. Then move onto the [course repo](https://github.com/Webbprogrammering/websoft).
+
+Find the button named "Fork", usually up to the right. Click on it to fork (copy) the course repo into your own account.
+
+There are more information about [forking a repo](https://help.github.com/en/github/getting-started-with-github/fork-a-repo) in the help section.
+
+
+
+### Clone the course repo
+
+Once you have Git installed, and you have forked the course repo, then you can clone your own version of the to your local harddrive.
+
+Go to your repo, find the button labeled "Clone or Download". Open up your terminal and clone the repo. It will initially be easiest to use `https` as the cloning method. Feel free to use `ssh` if you understand what needs to be configured.
 
 ```
-git clone https://github.com/Webbprogrammering/websoft.git
+git clone https://github.com/your-account/websoft.git
 cd websoft
 ```
 
@@ -52,6 +67,9 @@ The repo contains a folder named `example/`, check it out to see what it contain
 Instead, make your own directory `work/`, in the repo, and save all your files and example programs. You can then copy examples into work and play around and change them as you wish.
 
 
+<!--
+
+### Push your own changes to the repo.
 
 ### Get updated course repo
 
@@ -63,6 +81,7 @@ git update
 ```
 
 Remember to do this before you start working on each new course section.
+-->
 
 <!--
 ### Create your own course repo on GitHub (optional/advanced)
