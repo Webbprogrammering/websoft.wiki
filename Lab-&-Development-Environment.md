@@ -37,7 +37,13 @@ cd websoft
 
 The repo contains a folder named `example/`, check it out to see what it contains.
 
-**Note.** Do not change any of the files in the repo, that may make it more difficult to get an updated version of the course repo. If you want to play and modify an example-program, then take a copy of it and move it below the folder `me/` which should contain all your own work in the course.
+
+
+### Create a working directory in the repo
+
+**Note.** Do not change any of the existing files in the repo. That prevents you to get an updated version of the course repo.
+
+Instead, make your own directory `work/`, in the repo, and save all your files and example programs. You can then copy examples into work and play around and change them as you wish.
 
 
 
@@ -49,6 +55,8 @@ There may be updates to the course repo and you can retrieve those update to you
 # Change directory to the repo
 git update
 ```
+
+Remember to do this before you start working on each new course section.
 
 <!--
 ### Create your own course repo on GitHub (optional/advanced)
