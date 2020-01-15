@@ -113,3 +113,16 @@ git pull
 ```
 
 Your local repo is then updated to mirror the master.
+
+
+
+## Create a tag and push it
+
+When you have a certain baseline in your project, you mey want to tag it with a version number. This makes it easier to know tha status of the repo.
+
+```
+git tag -a v1.0.0
+git push --tags
+```
+
+You can add a new tag at any stage.
