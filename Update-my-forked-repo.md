@@ -60,7 +60,7 @@ You can fetch updates from the "source" upstream and its default master branch.
 git pull source master
 ```
 
-This will merge the "source" into your "origin". You will get merge issues ff you have changed files in the "origin", that are available in the "source". That is why you always should do changes only to files below your `work/` directory.
+This will merge the "source" into your "origin". You may get merge issues if you have changed files in the "origin", that are available in the "source". That is why you always should do changes only to files below your `work/` directory.
 
 You can read more on this topic in "[Syncing a fork](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/syncing-a-fork)".
 
