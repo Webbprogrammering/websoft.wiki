@@ -41,15 +41,13 @@ It is sort of a health check on the repo and it compares your local version (you
 
 ## Add a file to the repo
 
-Go to your repo and create a new directory `work/s01/git` and move into it.
+Go to your repo and create a new directory `work/s01` and move into it.
 
 ```
 # Go to the course repo
 cd work
 mkdir s01
 cd s01
-mkdir git
-cd git
 touch try.html
 ls -l
 ```
