@@ -21,8 +21,22 @@ You need the code versioning system [Git](https://git-scm.com/). I propose you w
 You should configure your installation of Git, that is to identify yourself as the one that have changed the code. This is done in the terminal.
 
 ```
-git config user.email "your@email.somewhere"
-git config user.name "Your Name"
+git config --global user.email "your@email.somewhere"
+git config --global user.name "Your Name"
+```
+
+You can ensure that it was done correctly by entering the following command.
+
+```
+git config --global --list
+```
+
+It could look like this, when you execute that command, but with your name and your email. The `$` represents the prompt and is not part of the command written.
+
+```
+$ git config --global --list
+user.email=mikael.t.h.roos@gmail.com
+user.name=Mikael Roos
 ```
 
 You can get some help to [set up Git](https://help.github.com/en/github/getting-started-with-github/set-up-git) in the help section.
@@ -66,37 +80,15 @@ The course repo contains a folder named `example/`, check it out to see what it 
 
 **Note.** Do not change any of the existing files in the repo. That prevents you to get an updated version of the course repo.
 
-Instead, make your own directory `work/`, in the repo, and save all your files and example programs. You can then copy examples into work and play around and change them as you wish.
-
-
-<!--
-
-### Push your own changes to the repo.
-
-### Get updated course repo
-
-There may be updates to the course repo and you can retrieve those update to your local version of the repo lite this.
+Instead, make your own directory `work/` and save all your own work and example programs in that directory. You can copy files from `example/` into `work` and play around and change them as you wish.
 
 ```
-# Change directory to the repo
-git update
+# Go the websoft directory
+mkdir work
+cd work
+ls
 ```
 
-Remember to do this before you start working on each new course section.
--->
+In the Git Bash terminal you are using Unix terminal commands.
 
-<!--
-### Create your own course repo on GitHub (optional/advanced)
-
-You may create your own course repo to host your own work all throughout the course. The suggestion is to make the repo private to protect you from unwanted copying of your solutions.
-
-__Setup new github repo, change that to its master__
-__Show how one can get updates from the source__
-<!--
-
-
-<!--
-## Section 1: Additional tools
-
-The following tools are needed to carry out the tasks in this section.
--->
+If needed, read up on [Basic UNIX commands](http://mally.stanford.edu/~sr/computing/basic-unix.html).
