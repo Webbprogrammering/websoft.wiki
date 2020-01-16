@@ -14,6 +14,8 @@ Lets start with an overview of some basic commands.
 | `git commit -a -m "Message"` | Commit all `-a` changes to the repo and attach a commit message `-m "Message"`.
 | `git push` | Push all committed changes to your master on GitHub.
 | `git pull` | Update your local repo with and files changed on the master. Useful then updating the repo from several places.
+| `git tag -a v1.0.0 -m "Message"` | Add a tag to your repo and attach a tag message.
+| `git push --tags` | Push the tags to your master on GitHub.
 
 The commands are further explained below.
  

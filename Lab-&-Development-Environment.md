@@ -16,7 +16,7 @@ You need a texteditor or a more advanced Integrated Development Environment (IDE
 
 ### Git
 
-You need the code versioning system [Git](https://git-scm.com/). I propose you work in a terminal, but the GIT GUI might also work.
+You need the code versioning system [Git](https://git-scm.com/). I propose you work in a terminal like Git Bash, but the Git GUI might also work.
 
 You should configure your installation of Git, that is to identify yourself as the one that have changed the code. This is done in the terminal.
 

@@ -8,3 +8,7 @@ Here is an overview of the wiki pages, and how they relate to each course sectio
 * S01 Web Application Development
     * [Working with Git and GitHub](Working-with-Git-and-GitHub)
     * [Update my forked repo](Update-my-forked-repo)
+    * [Setup a website using GitHub Pages](Setup-a-website-using-GitHub-Pages)
+
+* S02 HTML, CSS and JavaScript
+    * [Create your website for reports](Create-your-website-for-reports)
