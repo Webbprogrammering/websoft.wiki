@@ -12,3 +12,13 @@ Here is an overview of the wiki pages, and how they relate to each course sectio
 
 * S02 HTML, CSS and JavaScript
     * [Create your website for reports](Create-your-website-for-reports)
+
+<!--
+
+* S03 Client side JavaScript with AJAX
+    * []()
+
+* S04 Server side JavaScript with Node and Express
+    * [Install Node and npm]()
+
+-->
