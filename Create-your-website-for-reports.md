@@ -29,7 +29,7 @@ You can review it by opening it up in you web browser.
 
 ## Publish on GitHub Pages
 
-Add, commit and publish the site. Update your home page so it links to your site in `work/report`.
+Add, commit and publish the site. Update your home page so it links to your site in `work/report/me.html`.
 
 
 
