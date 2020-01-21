@@ -19,6 +19,8 @@ Here is an overview of the wiki pages, and how they relate to each course sectio
     * []()
 
 * S04 Server side JavaScript with Node and Express
-    * [Install Node and npm]()
+    * [Install Node and npm](Install-Node-and-npm)
+    * [JavaScript and Node](JavaScript-and-Node)
+    * [The basics on Node and Express](The-basics-of-Node-and-Express)
 
 -->

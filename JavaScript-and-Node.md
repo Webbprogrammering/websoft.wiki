@@ -1,11 +1,12 @@
-![image](js-class-dice.png)
+![image](img/js-class-dice.png)
 
-We will take the first steps to build a program with JavaScript that we can run with Node.js. We start with the interactive interpreter and then put the code in a file and execute with the program node.
+We will take the first steps to build a program with JavaScript that we can run with Node.js. We start with the interactive interpreter and then put the code into a file and execute it using the Node.js intepretator.
 
 We also see how we can add functions and classes in separate modules that are included in our main program.
 
 When we are done we have built a small script, our first "Hello World" with JavaScript and Node.js and hopefully we have a basic structure in which we can write our programs.
 
+Write all your code, in a sub directory, below `work/s04`.
 
 
 Prerequisite
@@ -15,7 +16,7 @@ You can use one or more programming languages ​​before.
 
 You are familiar with the terminal and you have access to a text editor.
 
-You have installed Node.js, version 10 or later, and the package manager npm.
+You have installed Node.js, version 12 or later, and the package manager npm.
 
 You have read about the basics of the programming language JavaScript and you know that the website MDN contains information about the language's syntax and semantics.
 
@@ -88,7 +89,7 @@ undefined
 
 You can cancel the interpreter by pressing `ctrl-d`, which often means "end of input".
 
-Sometimes it is easy to quickly open an interpreter to test the constructor, but often you want to save the code in a file instead and run the file via the interpreter.
+Sometimes it is easy to quickly open an interpreter to test some code sample, but often you want to save the code in a file instead and run the file via the interpreter.
 
 
 
@@ -114,7 +115,7 @@ Hello World
 1 2
 ```
 
-Well, then we can run our first file with Node.js and JavaScript.
+Great, then we can run our first file with Node.js and JavaScript.
 
 
 
@@ -158,7 +159,7 @@ Structure the code in main
 
 Let's take a look at the code we just wrote and restructure it a bit. We have a scope here that is block-scope inside the function and we can create the variables at the beginning of the function, it becomes clearer that way.
 
-The function `console.log ()` is actually for debug printing and there is an equivalent of `console.info ()` which is for real printing. They work the same way so it's more of a semantic difference.
+The function `console.log()` is actually for debug printing and there is an equivalent of `console.info ()` which is for real printing. They work the same way so it's more of a semantic difference.
 
 To add some code to the code, I update the for loop and save the digit sequence in a variable that I then print, excluding the last comma character, with a built-in function [`substring()`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/substring).
 
@@ -200,9 +201,9 @@ Strict mode {#strict}
 
 In JavaScript there is something called "strict mode" which is a stricter handling of what can be done in the code. The code becomes a little more brutal and tells off when you write questionable code.
 
-It is common to see the construction `` use strict '' at the top of files where you want to make sure that the code is interpreted according to the strict mode.
+It is common to see the construction `"use strict";` at the top of files where you want to make sure that the code is interpreted according to the strict mode.
 
-I update my program and leave a comment at the top of the file and then follow the line.
+I update my program and leave a comment at the top of the file and make it look like this.
 
 ```javascript
 /**
@@ -212,10 +213,10 @@ I update my program and leave a comment at the top of the file and then follow t
  */
 "use strict";
 
-// Sedan följer min main funktion...
+// Hee is my main function...
 ```
 
-I save my updated program in `hello2.js`. When I run it it looks the same. It's a bit more about order and structure so get into the habit of adding a file comment and `'use strict ';`.
+I save my updated program in `hello2.js`. When I run it it looks the same as before. It's a bit more about order and structure so get into the habit of adding a file comment and `"use strict";`.
 
 It is a good idea to add your own name to all files. At least when we have it as schoolwork.
 
@@ -228,15 +229,15 @@ To learn more about strict mode, read about [Strict Mode in MDN](https://develop
 Creating functions in files
 --------------------------------------
 
-In Node.js we can work with modules that are included, it makes it easy to distribute the code in different files which makes it easier to test, maintain and further develop.
+In Node.js we can work with modules that are included into the main files. It makes it easy to distribute the code in different files which makes it easier to test, troubleshoot, maintain and further develop the code.
 
 Let's say we want to create a function that counts from a to b and prints a string with all numbers between a and b.
 
-Such a function may look like this, the function takes two arguments and returns the string. I rename the function to `stringRange (a, b)` and put the code in a file `stringRange.js`.
+Such a function may look like below. The function takes two arguments and returns the string. I rename the function to `stringRange(a, b)` and put the code in a file `stringRange.js`.
 
 Let's take it step by step and make the file with the function and at the same time test it, before we integrate it so it is called from the main function.
 
-Here's how to get my code, including two test cases at the end of the code.
+Here's how to get my code, including two test cases at the end of the code that shows that it works as expected.
 
 ```javascript
 /**
@@ -291,9 +292,9 @@ So far, this is just a function in the file.
 Create a module of functions
 --------------------------------------
 
-Let's create a module of the function above, a module that exports the function `stringRange ()` so that it can be used by `main ()`.
+Let's create a module of the function above, a module that exports the function `stringRange()` so that it can be used by `main()`.
 
-I place these changes in a copy of the file `stringRange.js` which I rename to` stringRange1.js`.
+I place these changes in a copy of the file `stringRange.js` which I rename to `stringRange1.js`.
 
 I need to comment out my test calls so they are not left when I now do a module to be imported by other files.
 
