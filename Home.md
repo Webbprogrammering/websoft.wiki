@@ -17,6 +17,11 @@ Here is an overview of the wiki pages, and how they relate to each course sectio
 * S03 Client side JavaScript with AJAX
     * To be defined
 
+<!--
+    * [Use JavaScript to make your website dynamic](Use-JavaScript-to-make-your-website-dynamic)
+-->
+
+
 * S04 Server side JavaScript with Node and Express
     * [Install Node and npm](Install-Node-and-npm)
     * [JavaScript and Node](JavaScript-and-Node)
