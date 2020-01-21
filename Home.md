@@ -21,7 +21,7 @@ Here is an overview of the wiki pages, and how they relate to each course sectio
     * [Install Node and npm](Install-Node-and-npm)
     * [JavaScript and Node](JavaScript-and-Node)
     * [Node Express and EJS](Node-Express-and-EJS)
-    * [Build a webapplication using Node and Express](Build-a-webapplication-using-Node-and-Express)
+    * [Build a web application using Node and Express](Build-a-web-application-using-Node-and-Express)
 
 <!--
 
