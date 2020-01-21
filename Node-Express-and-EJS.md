@@ -21,7 +21,7 @@ The example programs used in the article can be found in your course rep databas
 
 
 
-About Express and MEAN {#om}
+About Express and MEAN
 --------------------------------------
 
 [Express] (https://expressjs.com/) is a web and application server for Node.js. Express is part of the [MEAN] concept (http://mean.io/) which is a collection of modules for building web applications with Node.js. In this article we will use Express.js (E) and Node.js (N) in MEAN.
