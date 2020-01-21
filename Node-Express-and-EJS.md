@@ -6,6 +6,8 @@ The server should serve static files such as images, CSS and JavaScript (client 
 
 As a template engine, we use Embedded JavaScript templating (EJS) which helps us render HTML pages with dynamic JavaScript information. With a template engine, we can generate parts of the HTML code and print content from variables in JavaScript so that the content of the pages becomes dynamic.
 
+Write all your code in `work/s04/express`.
+
 
 
 Prerequisite
@@ -15,7 +17,7 @@ You can do the basics of Node.js and JavaScript on the server side.
 
 It is good if you have basic knowledge of HTML and CSS (as well as JavaScript on the client side). These techniques are used in the article but are not discussed in detail.
 
-The example programs used in the article can be found in your course rep database under `example/express`.
+The example programs used in the article can be found in your course rep database under `example/nodejs/express`.
 
 
 
@@ -112,7 +114,7 @@ app.listen(port, () => {
 });
 ```
 
-The code (found in your course repo under `example/express/index1.js`) prepares the Express server in the variable `app` and adds two routes for the paths `/` and `/about`. They will each give their answer when we reach them via their path in the browser. We also add a middleware called whatever path, it prints incoming request details, good for debugging. At the end of the code, we start the server at the selected port and print details in the terminal of the server that was started.
+The code (found in your course repo under `example/nodejs/express/index1.js`) prepares the Express server in the variable `app` and adds two routes for the paths `/` and `/about`. They will each give their answer when we reach them via their path in the browser. We also add a middleware called whatever path, it prints incoming request details, good for debugging. At the end of the code, we start the server at the selected port and print details in the terminal of the server that was started.
 
 This is how to start it through Node.js.
 
@@ -155,7 +157,7 @@ Structure the code into modules and functions
 
 Before we proceed, we restructure the code. As the code grows, we want to use modules, files and functions to get a good code structure that is easy to maintain and build upon.
 
-I start by making a copy of `index1.js` and save as` index2.js`. You can find the code example in `example/express/index2.js`.
+I start by making a copy of `index1.js` and save as` index2.js`. You can find the code example in `example/nodejs/express/index2.js`.
 
 
 
@@ -359,44 +361,31 @@ I make a copy of `index2.js` and rename it` index3.js` and make changes to that 
 
 ### Creating static resources in public
 
-To try, you can make a copy of all the files in `example/report` and save them under a new directory` public/`. It is a static website with only static resources.
+To try this out, you can make a copy of all the files in `example/report` or `work/report` and save them under a new directory` public/`. This is a static website with only static resources, to complement the dynamic routes we have written previously.
 
-Here is a command to help you copy the files.
-
-```text
-# Du står i din express-katalog och ett par steg upp ligger katalogen redovisa
-# Kolla att sökvägen är korrekt till katalogen du vill kopiera
-$ ls ../../../example/redovisa/
-favicon.ico  img/  js/  me.html  om.html  redovisning.html  style/
-
-# Nu kopierar vi allt innehåll i katalogen
-rsync -av ../../../example/redovisa/ public/
-```
-
-If you have installed the command `tree` in your terminal you can now see the directory tree under` public`. Otherwise you can just do an `ls -lR`.
+Check that you have a file structure looking like this.
 
 ```text
-$ tree public/
 public/
-├── favicon.ico
-├── img
-│   └── me.jpg
-├── js
-│   └── main.js
-├── me.html
-├── om.html
-├── redovisning.html
-└── style
-    └── style.css
-
-3 directories, 7 files
+├── about.html         
+├── css                
+│   └── style.css      
+├── favicon.ico        
+├── img                
+│   └── me.jpg         
+├── js                 
+│   └── main.js        
+├── me.html            
+└── report.html        
+                       
+3 directories, 7 files 
 ```
 
-Good, then we should add, in Express, so that we access these resources through the browser.
+Good, then we must add and configure, in Express, so that we access these resources through the browser.
 
 
 
-### Add public to Express
+### Add public/ to Express
 
 The following code lines in `index3.js` allow us to add a directory containing static resources.
 
@@ -462,7 +451,7 @@ Views and template engine
 
 Let's look at how we can render responses that are a combination of HTML and JavaScript variables, we call it dynamic pages because they change the appearance depending on the variables content.
 
-We use [EJS] (http://ejs.co/) as a template engine, their website supports us with the documentation. It's good to have now when we start using the template engine to create dynamic HTML pages.
+We use [EJS](http://ejs.co/) as a template engine, their website supports us with the documentation. It's good to have now when we start using the template engine to create dynamic HTML pages.
 
 I copy `index3.js` and save as `index4.js` and like my changes there.
 

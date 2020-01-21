@@ -6,7 +6,7 @@ We also see how we can add functions and classes in separate modules that are in
 
 When we are done we have built a small script, our first "Hello World" with JavaScript and Node.js and hopefully we have a basic structure in which we can write our programs.
 
-Write all your code, in a sub directory, below `work/s04`.
+Write all your code in `work/s04/node`.
 
 
 Prerequisite
@@ -196,7 +196,7 @@ JavaScript has some built-in objects that offer some built-in methods to call. C
 
 
 
-Strict mode {#strict}
+Strict mode
 ---------------------------------------------
 
 In JavaScript there is something called "strict mode" which is a stricter handling of what can be done in the code. The code becomes a little more brutal and tells off when you write questionable code.
