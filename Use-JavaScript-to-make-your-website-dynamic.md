@@ -1,6 +1,6 @@
 This is the assignment A03 for "Section 03: Section 3: Client side JavaScript with AJAX".
 
-You should save your work in `work/s03/a03`.
+You should save your work in `work/report`.
 
 
 
