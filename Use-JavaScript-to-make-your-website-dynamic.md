@@ -57,7 +57,7 @@ Requirements grade 4
     1. Use a JavaScript timer to hide and show your duck.
     1. Attach some event to parts of your page, that depending on the user interaction hides/shows the duck. 
 
-1. Add another page `flag.html` which has three links showing three different country names. Each country flag should be displayed when the user clicks the country link. The flags should be created using HTML/CSS (no images).
+1. Add another page `flag.html` which has three links showing three different country names. Each country flag should be displayed when the user clicks the country link. The flags should be created using pure HTML/CSS (no images).
 
 
 
