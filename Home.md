@@ -22,6 +22,15 @@ Here is an overview of the wiki pages, and how they relate to each course sectio
     * [Node Express and EJS](Node-Express-and-EJS)
     * [Build a web application using Node and Express](Build-a-web-application-using-Node-and-Express)
 
-<!--
+* S05 PHP and databases with MySQL/MariaDB
+    * [Install XAMPP with PHP and MariaDB](Install-XAMPP-with-PHP-and-MariaDB)
 
+<!--
+    * [Use PHP to do CRUD on a database](Use-PHP-to-do-CRUD-on-a-database)
+
+* S06: JavaScript and PHP frameworks
+* S07: ASP.NET and Model View Controller (MVC)
+* S08: Web application performance
+* S09: Web security and OWASP
+* S10: Project
 -->

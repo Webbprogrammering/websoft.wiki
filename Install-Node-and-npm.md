@@ -9,9 +9,9 @@ The environment means that you can run JavaScript on your computer and you can a
 Read more
 -------------------------------
 
-You can read more about [Node.js on the site] (https://nodejs.org/).
+You can read more about [Node.js on the site](https://nodejs.org/).
 
-You can read more about [npm on the site] (https://www.npmjs.com/). There you can also search for the packages that are published.
+You can read more about [npm on the site](https://www.npmjs.com/). There you can also search for the packages that are published.
 
 
 
@@ -25,7 +25,7 @@ You are familiar with the terminal and how to install programs.
 Install
 -------------------------------
 
-Go to the [Node Download Page] (https://nodejs.org/en/download/). Download the installer and install.
+Go to the [Node Download Page](https://nodejs.org/en/download/). Download the installer and install.
 
 The node and npm programs are automatically added to your PATH.
 
@@ -72,10 +72,10 @@ Hello
 
 
 
-Verifiera att npm fungerar
+Verifiera that npm works
 -------------------------------
 
-Se vad du kan göra med npm.
+Verify that npm is installed and works.
 
 ```text
 $ npm --version

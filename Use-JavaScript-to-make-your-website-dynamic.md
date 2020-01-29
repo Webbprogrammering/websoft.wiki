@@ -9,7 +9,7 @@ Prerequisites
 
 You attained the lectures on HTML, CSS and JavaScript so you have basic knowledge on how to code JavaScript in the browser.
 
-You should install a web browser like XAMPP to be able to use fetch locally and not only on GitHub Pages.
+You should install a web server like XAMPP to be able to use fetch locally and not only on GitHub Pages.
 
 **Optional** You may try out JavaScript constructs in the terminal if you have installed [node](Install-Node-and-npm).
 
