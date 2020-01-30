@@ -1,0 +1,61 @@
+This is how the project is setup, "A10: Project".
+
+The project code should not be published as a part of your git repo, that is to avoid the risk of someone copies your work.
+
+**INTERMEDIATE, TO BE UPDATED**
+
+
+
+Prerequisite
+--------------------------------------
+
+You have attained the lectures and you know your way around the content of the course repo.
+
+
+
+Information
+--------------------------------------
+
+You can choose from the following server side techniques while implementing the project.
+
+* PHP
+* Node.js
+* .NET
+
+You may choose your own topic for the project, you can develop (a base for) a eshop, a forum, a social platform or other of your own liking.
+
+
+
+Project start
+--------------------------------------
+
+1. Team up and supply some brief information on the topic for your web application and your choice of techniques. Do this by a hand in on Canvas.
+
+
+
+Requirements grade 3
+--------------------------------------
+
+
+
+
+Requirements grade 4
+--------------------------------------
+
+1. Do all requirements for grade 3.
+
+
+
+Requirements grade 5
+--------------------------------------
+
+1. Do all requirements for grade 4.
+
+
+
+Presentation
+--------------------------------------
+
+1. Review
+
+1. Presentation

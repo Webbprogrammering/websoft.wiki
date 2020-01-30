@@ -31,5 +31,7 @@ Here is an overview of the wiki pages, and how they relate to each course sectio
 * S07: ASP.NET and Model View Controller (MVC)
 * S08: Web application performance
 * S09: Web security and OWASP
-* S10: Project
 -->
+
+* S10: Project
+    * [Project](Project)
