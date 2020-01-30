@@ -17,7 +17,7 @@ We are using [PHP](https://www.php.net/) as a server side scripting language. Li
 
 We are using [MariaDB](https://mariadb.com/) as the database, it is a drop in replacement for MySQL. Use its [documentation](https://mariadb.com/kb/en/documentation/) to see how to write SQL queries.
 
-You may use your own installation of MySQL, instead of the MariaDB that comes with XAMPP.
+You may use your own installation of [MySQL](https://dev.mysql.com/doc/refman/8.0/en/), if you prefer, instead of the MariaDB that comes with XAMPP.
 
 
 
