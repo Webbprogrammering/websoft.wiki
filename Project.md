@@ -1,8 +1,9 @@
+INTERMEDIATE, TO BE UPDATED
+=====================================
+
 This is how the project is setup, "A10: Project".
 
 The project code should not be published as a part of your git repo, that is to avoid the risk of someone copies your work.
-
-**INTERMEDIATE, TO BE UPDATED**
 
 
 
@@ -35,7 +36,12 @@ Can I use some fancy framework? Ask the teacher.
 Project start
 --------------------------------------
 
-1. Team up and supply some brief information on the topic for your web application and your choice of techniques. Do this by a hand in on Canvas.
+Team up and supply some brief information on:
+    * The topic for your web application.
+    * Your choice of techniques.
+    * State what grade you are aiming for (without actual deciding).
+    
+Do this by a hand in on Canvas.
 
 
 
