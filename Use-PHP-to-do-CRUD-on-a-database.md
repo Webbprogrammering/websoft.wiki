@@ -47,6 +47,8 @@ Requirements grade 3
 
 1. Apply a common page structure to `[me,about,report].php`. Where is the PHP-code and where is the HTML-code. Prepare to make it easy to build more pages.
 
+1. Update your database table to use an auto incremented integer as primary key.
+
 1. Create a new page `search.php` (using your common header and footer) that is a basic search engine that uses a HTML form and connects to your database and performs a wildcard search in the `tech` table (or another table of your choice). Ensure that the table contains at least 7 rows and three columns.
 
 1. All pages should be placed to your website navbar.
@@ -58,11 +60,9 @@ Requirements grade 4
 
 1. Do all requirements for grade 3.
 
-1. Make your duck a bit more dynamic, either by:
-    1. Use a JavaScript timer to hide and show your duck.
-    1. Attach some event to parts of your page, that depending on the user interaction hides/shows the duck. 
+1. Create a page `create.php` to enable to create new rows into the table.
 
-1. Add another page `flag.html` which has three links showing three different country names. Each country flag should be displayed when the user clicks the country link. The flags should be created using pure HTML/CSS (no images).
+1. Create a page `update.php` to enable to update the values of a row in the table.
 
 
 
@@ -71,8 +71,8 @@ Requirements grade 5
 
 1. Do all requirements for grade 4.
 
-1. Add a select/option form element and fill it up with some municipalities (at least three) in Sweden. The municipality data should be `fetch()` from a json file and used to populate the select/option. When the user selects a option, another fetch should be done to retrieve and update the HTML table with all schools in that municipality.
+1. Create a page `delete.php` to enable to delete rows from the table.
 
-1. When the flag is displayed, hide the flag when the user clicks on it. Use a CSS transition to make a smooth transition from displayed to not displayed.
+1. Create a page `read.php` to list the content of the table as a HTML table. Add links to click to provide easy navigation, by clicking a link, to create, update, delete the items in the database table. It should be possible to click on links to navigate and do all CRUD to the table.
 
-1. Organise your code for flag and duck, using JavaScript object `{}`, where feasibble, using properties and methods.
+1. Optional. Organise your code by separating HTML from PHP by adding all HTML-parts of `[search,create,update,delete,read].php` as views in `view/[search,create,update,delete,read].php`. Its called [separation of concerns](https://en.wikipedia.org/wiki/Separation_of_concerns).
