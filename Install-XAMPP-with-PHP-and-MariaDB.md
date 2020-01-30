@@ -51,7 +51,7 @@ Go to the [download page](https://www.apachefriends.org/download.html) and find 
 * 7.4.1 / PHP 7.4.1 (Use this, or a newer version)
 * XAMPP-VM / PHP 7.4.1 (avoid this VM-version, if you are unfamiliare with it)
 
-Download it and run its installation program.
+Download it and run the installation program.
 
 
 
@@ -62,7 +62,7 @@ Go to the [download page](https://www.apachefriends.org/download.html) and find 
 
 * 7.4.1 / PHP 7.4.1 (Use this, or a newer version)
 
-Download it and run its installation program.
+Download it and run the installation program.
 
 
 
