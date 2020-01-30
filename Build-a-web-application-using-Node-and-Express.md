@@ -10,7 +10,7 @@ Prerequisites
 You have worked though the following articles.
 
 * [JavaScript and Node](JavaScript-and-Node)
-* [The basics on Node and Express](The-basics-of-Node-and-Express)
+* [Node-Express-and-EJS](Node-Express-and-EJS)
 
 
 
@@ -28,7 +28,7 @@ Requirements grade 3
 
 1. You should create an Express application that can be started using `node index` and it should run on port 1337.
 
-1. Add a copy of your `work/report` so it can be accessed through the path `report/`.
+1. Add a copy of your `work/report` so it can be accessed through the path `report.html`.
 
 1. Add a path `lotto` that prints out a web page showing a lotto draw, a serie of 7 numbers, all between 1 and 35.
 
@@ -63,3 +63,12 @@ Requirements grade 5
 1. Update the web page and do another nice output showing a table where the actual number from the lotto draw, are marked.
 
 1. Add to the page, a message showing how many correct numbers you had.
+
+
+
+Optional and for the fun of showing off
+-----------------------
+
+This exercise connects client side `fetch()` (A03) with the server side JSON REST API (grade 4 above).
+
+1. Add a page `lotto.html` that has client side JavaScript where the user can enter a serie of figures through a HTML form element, when a submit button is pressed the row is sent to the server, through `lotto-json`. The JSON response is retreieved in the page, and without reloading the page it is updated showing how many hits you had with your lotto serie.
