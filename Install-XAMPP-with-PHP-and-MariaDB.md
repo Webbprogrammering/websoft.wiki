@@ -28,6 +28,8 @@ You are familiar with the terminal and how to install programs.
 
 You have basic knowledge of HTML files and you have a texteditor and you know your way around your filesystem.
 
+You have some sample programs that will help you carry out the assignment, you find them in the course repo at `example/php`.
+
 
 
 Install on Linux 
