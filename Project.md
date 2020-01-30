@@ -11,6 +11,8 @@ Prerequisite
 
 You have attained the lectures and you know your way around the content of the course repo.
 
+Your team may consist of 2, 3 or 4 members.
+
 
 
 Information
@@ -22,7 +24,11 @@ You can choose from the following server side techniques while implementing the 
 * Node.js
 * .NET
 
-You may choose your own topic for the project, you can develop (a base for) a eshop, a forum, a social platform or other of your own liking.
+You may choose your own topic for the project, you can develop (a base for) a eshop, a forum, a social platform or a REST API or other of your own liking.
+
+Your frontend might be aimed at desktop or mobile users. The frontend is developed using HTML, CSS and JavaScript.
+
+Can I use some fancy framework? Ask the teacher.
 
 
 
