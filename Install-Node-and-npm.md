@@ -36,10 +36,6 @@ node --version
 npm --version
 ```
 
-This is what it looks like in the terminal `cmd`.
-
-![Node and npm are installed in your Windows machine.](cmd-node-npm-version.png)
-
 
 
 Verify that Node.js works
