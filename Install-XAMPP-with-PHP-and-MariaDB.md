@@ -120,7 +120,7 @@ for ($i = 1; $i < 9; $i++) {
 Put the two files in the directory `htdocs/`.
 
 * Windows `C:\xampp\htdocs`
-* macOS `/Applications/xampp/htdocs`
+* macOS `/Applications/XAMPP/htdocs`
 
 Open your web browser to `http://localhost/hello.html` and to `http://localhost/hello.php`.
 
@@ -136,7 +136,7 @@ In your directory `htdocs/`, create a symbolic link `home` that points to your h
 On macOS (similair on Linux) using the terminal.
 
 ```
-cd /Applications/xampp/htdocs
+cd /Applications/XAMPP/htdocs
 ls "$HOME"
 ln -s "$HOME" home
 ls -l home
