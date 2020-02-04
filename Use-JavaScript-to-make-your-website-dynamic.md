@@ -70,4 +70,4 @@ Requirements grade 5
 
 1. When the flag is displayed, hide the flag when the user clicks on it. Use a CSS transition to make a smooth transition from displayed to not displayed.
 
-1. Organise your code for flag and duck, using JavaScript object `{}`, where feasibble, using properties and methods.
+1. Organise your code for flag and duck, using JavaScript object `{}`, where feasible, using properties and methods.
