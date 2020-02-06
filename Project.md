@@ -23,7 +23,7 @@ You can choose from the following server side techniques while implementing the 
 
 * PHP
 * Node.js
-* .NET
+* ASP.NET with C#
 
 You may choose your own topic for the project, you can develop (a base for) a eshop, a forum, a social platform or a REST API or other of your own liking.
 
