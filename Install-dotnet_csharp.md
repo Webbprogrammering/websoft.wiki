@@ -14,9 +14,7 @@ You have basic knowledge on the .NET environment.
 Install
 -------------------------------
 
-Go to the [.NET Core Download Page](https://docs.microsoft.com/en-us/dotnet/core/install/).
-
-Install the .NET Core SDK.
+Go to the [.NET Core Download Page](https://docs.microsoft.com/en-us/dotnet/core/install/) and install the .NET Core SDK.
 
 Check what versions you have installed.
 

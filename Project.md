@@ -40,7 +40,7 @@ Team up and supply some brief information on:
     * The topic for your web application.
     * Your choice of techniques.
     * State what grade you are aiming for (without actual deciding).
-    
+
 Do this by a hand in on Canvas.
 
 
