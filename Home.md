@@ -26,9 +26,9 @@ Here is an overview of the wiki pages, and how they relate to each course sectio
     * [Install XAMPP with PHP and MariaDB](Install-XAMPP-with-PHP-and-MariaDB)
     * [Use PHP to do CRUD on a database](Use-PHP-to-do-CRUD-on-a-database)
 
-<!--
 * S07: ASP.NET and Model View Controller (MVC)
     * [Install .NET Core and C#](Install-dotnet_csharp)
+<!--
     * [Code using C# and ASP.NET](Build-applications-using-csharp-and-asp-dotnet)
 -->
 
