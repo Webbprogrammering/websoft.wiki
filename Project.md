@@ -1,9 +1,6 @@
-INTERMEDIATE, TO BE RELEASED FRIDAY 7, FEBRUARY, 1500
-=====================================
+This is how the project is setup, "A10: Project", and the requirements on how to fullfill it.
 
-This is how the project is setup, "A10: Project".
-
-The project code should not be published as a part of your git repo, that is to avoid the risk of someone copies your work.
+The project code should _not_ be published as a part of your git repo, that is to avoid the risk of someone copies your work.
 
 
 
@@ -48,9 +45,10 @@ Project start
 --------------------------------------
 
 Team up and supply some brief information on:
-    * The topic for your web application.
-    * Your choice of techniques.
-    * State what grade you are aiming for (without actual deciding).
+
+* The topic for your web application.
+* Your choice of techniques.
+* State what grade you are aiming for (without actual deciding).
 
 Do this by a submission on Canvas.
 
