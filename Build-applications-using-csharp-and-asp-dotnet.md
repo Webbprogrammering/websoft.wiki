@@ -2,8 +2,6 @@ This is the assignment A07 for "Section 07: ASP.NET and Model View Controller (M
 
 You should save your work in `work/s07/console` and `work/s07/webapp`.
 
-**NOTE** Will be updated with ASP.NET assignments.
-
 
 
 Prerequisites
@@ -54,8 +52,11 @@ Requirements grade 3
     1. The choice "View account by number" should ask the user for an id and show the account that matches that id.
 
 1. webapp
-    1. Create a web application.
-    1. TBD
+    1. Create a web application that uses your account database.
+    1. Create a page to your application, name it "About" and put some basic text in it, describing this exercise.
+    1. In the Home page, generate a HTML table of all accounts, read data from the json file. Use a Model class for Account and a Service class for the json file reader.
+    1. Add a controller that provides a json response with all accounts, add it to the path `api/accounts`.
+    1. Add a controller, to handle the route `api/account/<number>` which shows the account details for that particular account. For example, the path `api/account/111111` show a json response with all details on that account. Proved an error message, as json, when the account number does not exists.
 
 
 
@@ -69,7 +70,7 @@ Requirements grade 4
     1. Add a choice "move" that moves money (balance) from one account number to another account number. Save the updated JSON file.
 
 1. webapp
-    1. TBD.
+    1. Add a controller that supports moving between two accounts. You may choose to solve this using the rest api or through a html form. However, use a post method in any case.
 
 
 
@@ -83,4 +84,5 @@ Requirements grade 5
     1. Organise your code in at least one external class in its own file.
 
 1. webapp
-    1. TBD.
+    1. Make it possible to move money between accounts using both a HTML post form and through the JSON REST API. Use controllers and models to separate your code and use Razor for the html form pages.
+    1. Ensure you are reusing your code, avoid duplicate code.
