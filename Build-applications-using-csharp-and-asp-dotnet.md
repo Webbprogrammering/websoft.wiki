@@ -57,6 +57,7 @@ Requirements grade 3
     1. In the Home page, generate a HTML table of all accounts, read data from the json file. Use a Model class for Account and a Service class for the json file reader.
     1. Add a controller that provides a json response with all accounts, add it to the path `api/accounts`.
     1. Add a controller, to handle the route `api/account/<number>` which shows the account details for that particular account. For example, the path `api/account/111111` show a json response with all details on that account. Proved an error message, as json, when the account number does not exists.
+    1. Update the navigation and add links to all your pages and routes.
 
 
 
