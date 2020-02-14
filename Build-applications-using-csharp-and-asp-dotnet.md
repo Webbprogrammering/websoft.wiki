@@ -85,5 +85,5 @@ Requirements grade 5
     1. Organise your code in at least one external class in its own file.
 
 1. webapp
-    1. Make it possible to move money between accounts using both a HTML post form and through the JSON REST API. Use controllers and models to separate your code and use Razor for the html form pages.
+    1. Make it possible to move money between accounts using both a HTML post form and through the JSON REST API. Use controllers and models to separate your code and use Razor for the html form pages. Use POST and PUT as request method.
     1. Ensure you are reusing your code, avoid duplicate code.
