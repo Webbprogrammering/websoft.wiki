@@ -71,7 +71,7 @@ Requirements grade 4
     1. Add a choice "move" that moves money (balance) from one account number to another account number. Save the updated JSON file.
 
 1. webapp
-    1. Add a controller that supports moving between two accounts. You may choose to solve this using the rest api or through a html form. However, use a post method in any case.
+    1. Add a controller that supports moving between two accounts. You may choose to solve this using the rest api or through a html form. Use a POST or PUT method. GET is not the prefereed way when updating the state of the web application.
 
 
 
