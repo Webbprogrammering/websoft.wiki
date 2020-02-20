@@ -35,7 +35,7 @@ Here is an overview of the wiki pages, and how they relate to each course sectio
     * [Build applications using C# and ASP.NET](Build-applications-using-csharp-and-asp-dotnet)
 
 * S08: Web application performance
-    * [Analyse performance of web sites](Analyse_performance_of_websites)
+    * [Analyse performance of web sites](Analyse-performance-of-websites)
 
 <!--
 * S09: Web security and OWASP
