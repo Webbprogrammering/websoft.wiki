@@ -27,4 +27,4 @@ Requirements
     * [PageSpeed Insights](https://developers.google.com/speed/pagespeed/insights/)
     * [Lighthouse](https://developers.google.com/web/tools/lighthouse)
 
-1. Summarise your findings and elaborate upon web performance in general and your test suite in particular. Provide suggestions on how to quickly improve performance of your tested web sites.
+1. Summarise your findings and elaborate upon web performance in general and your test suite in particular. Provide suggestions on how to quickly improve performance of your tested web sites. Note if you found any worst cases or really bad usage.
