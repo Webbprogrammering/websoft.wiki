@@ -9,7 +9,7 @@ Prerequisites
 
 You have worked though the following articles.
 
-* [Install .NET Core and C#](Install-dotnet_csharp)
+* [Install .NET Core and C#](Install-dotNET-and-Csharp)
 
 You have visited the lectures to get a brief introduction to the following techniques.
 
